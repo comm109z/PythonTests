@@ -6,4 +6,3 @@ def test_encode_msg():
     assert result == "ba" , "Encoding message failed"
     return
     
-    
