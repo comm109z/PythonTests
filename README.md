@@ -2,6 +2,8 @@
 
 Please find the instructions for this workshop on your ELE page.
 
+To run the program use code:
+
 ```
 python 7b_part1.py
 ```
