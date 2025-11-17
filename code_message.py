@@ -27,6 +27,7 @@ def decode_msg(msg, code_dict):
     for key in code_dict.keys():
         val = code_dict[key]
         decode_dict[val] = key
+        print(code_dict, decode_dict)
         return encode_msg(msg, decode_dict)
 
 def get_message():
