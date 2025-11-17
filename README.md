@@ -10,3 +10,4 @@ python code_message.py
 
 The code has a bug so while encoding a message works, decoding is broken. 
 
+You can run the tests you write using the 
