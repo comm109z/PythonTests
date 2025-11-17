@@ -20,6 +20,7 @@ def encode_msg(msg, code_dict):
     # uncomment if you want to debug
     # print("translating msg:", msg)
     # print("using dictionary:")
+    # print(code_dice)
     coded_msg = []
     for l in msg:
         coded_msg.append( code_dict[l] )
