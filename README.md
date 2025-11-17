@@ -1,4 +1,4 @@
-## Workshop 7b
+## Python Tests Workshop
 
 Please find the instructions for this workshop here: 
 
