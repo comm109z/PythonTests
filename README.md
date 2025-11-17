@@ -8,7 +8,7 @@ To run the program use code:
 python code_message.py
 ```
 
-The code has a bug so while 
+The code has a bug so while encoding a message works, decoding is broken. 
 
 After completing the exercises please run the following commands in the terminal.
 
