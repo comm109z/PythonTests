@@ -125,4 +125,3 @@ fi
 
 PS1="\$ "
 bash /workspaces/PythonTests/.profile/auto-commit-all.sh
-bash /workspaces/PythonTests/.profile/auto-commit-all.sh
