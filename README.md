@@ -8,6 +8,8 @@ To run the program use code:
 python code_message.py
 ```
 
+The code has a bug so while 
+
 After completing the exercises please run the following commands in the terminal.
 
 These lines will save your code in three stages:
