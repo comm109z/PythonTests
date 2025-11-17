@@ -17,7 +17,8 @@ def reverse_dict(mydict):
         decode_dict[val] = key
 
 def encode_msg(msg, code_dict):
-    # uncomment if you 
+    # uncomment if you want to debug
+    # print("")
     coded_msg = []
     for l in msg:
         coded_msg.append( code_dict[l] )
