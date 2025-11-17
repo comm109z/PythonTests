@@ -2,7 +2,7 @@
 
 Please find the instructions for this workshop on your ELE page.
 
-To run the program use code:
+To run the program type the following in the terminal:
 
 ```
 python code_message.py
