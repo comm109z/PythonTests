@@ -1,8 +1,6 @@
 ## Python Tests Workshop
 
-Please find the instructions for this workshop here: 
-
-https://github.com/ipynb-python/Workshop-7b-Instructions/blob/main/README.md
+Please find the instructions for this workshop on your ELE page.
 
 As you work test your code in the terminal e.g. using
 ```
