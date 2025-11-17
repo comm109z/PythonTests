@@ -9,9 +9,11 @@ python code_message.py
 ```
 
 The code has a bug so while encoding a message works, decoding is broken. 
+(See inst)
 
 You can run the tests you write using pytest with the command:
 
 ```
 pytest code_message.py
 ```
+
