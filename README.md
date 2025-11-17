@@ -14,6 +14,6 @@ The code has a bug so while encoding a message works, decoding is broken.
 You can run the tests you write using pytest with the command:
 
 ```
-pytest code_message.py
+python -m pytest 
 ```
 
