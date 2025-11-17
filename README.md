@@ -2,7 +2,6 @@
 
 Please find the instructions for this workshop on your ELE page.
 
-Y
 ```
 python 7b_part1.py
 ```
