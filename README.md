@@ -2,7 +2,7 @@
 
 Please find the instructions for this workshop on your ELE page.
 
-As you work test your code in the terminal e.g. using
+Y
 ```
 python 7b_part1.py
 ```
