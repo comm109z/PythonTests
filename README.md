@@ -5,7 +5,7 @@ Please find the instructions for this workshop on your ELE page.
 To run the program use code:
 
 ```
-python 7b_part1.py
+python code_message.py
 ```
 
 After completing the exercises please run the following commands in the terminal.
